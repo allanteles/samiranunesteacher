@@ -72,7 +72,7 @@ window.EC_CONFIG = {
   // Analytics: só carregam depois que a pessoa aceita os cookies
   analytics: {
     ga4Id: "[DEFINIR]",        // ex.: "G-XXXXXXXXXX"
-    metaPixelId: "[DEFINIR]"   // ex.: "123456789012345"
+    metaPixelId: "821608867923010"   // ex.: "123456789012345"
   },
 
   // Mensagens pré-preenchidas do WhatsApp (uma por botão, para saber de onde veio a conversa)
