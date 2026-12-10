@@ -570,6 +570,11 @@ section {
     margin: 0 auto;
 }
 
+/* 4 cards na home: 2 em cima e 2 embaixo no computador */
+.cards-grid--4 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .card-navegacao {
     background: #404040;
     border-radius: 15px;
@@ -650,12 +655,13 @@ section {
 
 /* Responsividade para cards de navegação */
 @media (max-width: 768px) {
-    .cards-grid {
+    .cards-grid,
+    .cards-grid--4 {
         grid-template-columns: 1fr;
         gap: 1.5rem;
         padding: 0 1rem;
     }
-    
+
     /* No celular a foto aparece inteira, sem nenhum corte */
     .card-image {
         height: auto;
